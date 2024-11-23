@@ -2,7 +2,7 @@ Fatigué des limites de la télévision traditionnelle ? Atlas Pro ONTV vous pro
 
 Une diversité de chaînes inégalées
 
-Que vous soyez passionné de sport, de cinéma, de séries ou de documentaires, Atlas Pro a ce qu'il vous faut. Notre catalogue riche et varié couvre tous les genres et toutes les langues, vous permettant de découvrir de nouveaux horizons télévisuels.
+Que vous soyez passionné de sport, de cinéma, de séries ou de documentaires, [Atlas pro ontv](https://atlaspro-tv.net/) a ce qu'il vous faut. Notre catalogue riche et varié couvre tous les genres et toutes les langues, vous permettant de découvrir de nouveaux horizons télévisuels.
 
 Une Qualité d'Image Éblouissante
 
